@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+out.xml
+*.xml
+!examples/*.xml
+src/grammar/*.py
